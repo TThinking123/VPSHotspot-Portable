@@ -1,0 +1,13 @@
+﻿{
+    "SSHHost":  "",
+    "SSHPort":  22,
+    "SSHUser":  "root",
+    "SSHKeyFile":  "",
+    "SSHUseSudo":  false,
+    "EndpointIPv4":  "",
+    "EndpointPort":  443,
+    "ServerListenPort":  443,
+    "ExpectedIPv4":  "",
+    "Ssid":  "VPS-Home-IP",
+    "WifiPassword":  "ChangeMe2026"
+}

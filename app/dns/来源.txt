@@ -1,0 +1,5 @@
+来源：https://github.com/basil00/WinDivert/releases/tag/v2.2.2
+发布包：WinDivert-2.2.2-A.zip，使用 x64/WinDivert.dll 与 x64/WinDivert64.sys。
+驱动 Authenticode 签名已验证 Valid；加载前再次验证。
+用途：只处理从 192.168.137.1 发出的 DHCP（UDP 67 → 68）回复，将 DNS 选项固定为 10.203.77.1，不处理普通应用流量。
+原始许可见 LICENSE。

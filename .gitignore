@@ -1,0 +1,16 @@
+# Runtime logs and status outputs
+最近运行结果.txt
+*.log
+
+# Private keys, credentials, and WireGuard configs
+*.key
+*.pem
+*.ppk
+*.conf
+endpoint-route.json
+desktop-validation.json
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store

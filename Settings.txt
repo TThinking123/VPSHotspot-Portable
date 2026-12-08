@@ -1,0 +1,15 @@
+﻿# 可用记事本编辑；每行 配置项=值；保存为 UTF-8。
+# 不要填写 SSH 密码或密钥口令，登录时由 ssh 单独询问。
+# 修改后重新运行 Settings.cmd 应用；Settings.txt 优先于 Settings.json。
+# 对端/出口留空时，会根据 SSH IPv4 建议默认值；地址不同请分别填写并核对。
+SSHHost=
+SSHPort=22
+SSHUser=root
+SSHKeyFile=
+SSHUseSudo=False
+EndpointIPv4=
+EndpointPort=443
+ServerListenPort=443
+ExpectedIPv4=
+Ssid=VPS-Home-IP
+WifiPassword=ChangeMe2026

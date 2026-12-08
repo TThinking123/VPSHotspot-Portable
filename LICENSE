@@ -1,0 +1,36 @@
+VPSHotspot-Portable Non-Commercial Source-Available License
+Copyright (c) 2026 TThinking123
+Official Repository: https://github.com/TThinking123/VPSHotspot-Portable
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to use, copy,
+modify, and share the Software STRICTLY FOR PERSONAL, NON-COMMERCIAL PURPOSES,
+subject to the following conditions:
+
+1. No Commercial Use:
+   You may NOT sell, resell, lease, sublicense, bundle in a paid product/service,
+   or otherwise use the Software (in original or modified form) for any direct or
+   indirect commercial purpose (including paid tutorials, paid remote setup
+   packages, or marketplace listings) without prior written permission from the
+   copyright holder (TThinking123).
+
+2. Attribution & Integrity:
+   The above copyright notice, this license text, and all author/origin
+   identifiers embedded in the Software (including assembly metadata and
+   manifest records) MUST be retained intact in all copies or substantial
+   portions of the Software.
+
+3. Third-Party Components:
+   Third-party components bundled in `app/dns` (WinDivert) and `app/installers`
+   (WireGuard) remain subject to their respective original licenses.
+
+4. No Warranty:
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+--------------------------------------------------------------------------------
+中文简要说明（以英文条款为准）：
+本软件由 TThinking123 免费开源，仅供个人学习与非商业用途使用。
+严禁任何形式的倒卖、收费打包、付费代装捆绑销售或商业二次分发；
+转发或二次修改必须完整保留本版权声明、开源仓库地址与作者标识。
